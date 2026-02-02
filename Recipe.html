@@ -24,13 +24,16 @@
             width: 50%;
             border-collapse: collapse;
             margin-top: 20px;
+            display: flex;
+        
         }
+        
         table, th, td {
-            border: 1px solid #ccc;
-        }
-        th, td {
             padding: 10px;
             text-align: left;
+            border-bottom: 1px solid brown;
+            margin-left: 30px;
+            margin-right: 30px;
         }
         .list {
             max-width: 800px;
@@ -74,7 +77,7 @@
     <hr>
     <h2>Nutrition</h2>
     <p>The table below shows nutritional values perserving without the additional fillings</p>
-<table>
+<table class="table">
     <tr>
         <td>Calories</td>
         <td>277 kcal</td>
